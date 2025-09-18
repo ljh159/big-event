@@ -1,0 +1,27 @@
+package com.example.service;
+
+import com.example.pojo.User;
+
+/**
+ * ClassName: UserService
+ * Package: com.example.service
+ * Description:
+ *
+ * @Author ljh
+ * @Create 2025/9/12 11:22
+ * @Version 1.0
+ */
+
+public interface UserService {
+    // 根据用户名查询用户
+    User findByUserName(String username);
+    //注册
+    void register(String username, String password);
+    //更新
+    void update(User user);
+
+    //更新头像
+    void updateAvatar(String avatarUrl);
+    //更新密码
+    void updatePwd(String newPwd);
+}
